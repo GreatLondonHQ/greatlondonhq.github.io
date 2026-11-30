@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://greatlondonhq.github.io/sitemap.xml
